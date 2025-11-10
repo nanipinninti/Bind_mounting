@@ -1,0 +1,6 @@
+Build images
+docker build -t nanipinninti:bind-volume .
+
+Run the container
+docker run -p 3000:5001 -d -v "/home/dexur-nani/Desktop/Personal/Docker_course/Codes/Bind_mounting:/nani:ro" --name bind-volume 998543bfc8c9
+format : docker run -p <>:<> -v "absoultue path for source code dir:<directory created in docker>:readonly" 
